@@ -1,0 +1,83 @@
+:root {
+    --blue-to-red: hue-rotate(162deg) brightness(0.7) saturate(1.7);
+    --red-to-blue: hue-rotate(237deg) brightness(1.8);
+    /* The grimoire canvas frame uses border-style: inset, which fakes a bevel by
+       shading the border colour. It needs a light value to have room to shade
+       against the dark canvas -- a themed border colour flattens it out. */
+    --frame-bevel: #ccc;
+}
+
+/* SortableJS styles */
+.list-group-item.sortable-ghost {
+    opacity: 0.5;
+    background-color: #4a5866;
+}
+
+html {
+    overscroll-behavior: contain;
+}
+
+body {
+    overflow-x: hidden;
+}
+
+body {
+    background-image: url('https://cdn.botc.games/images/background-dark.png');
+    background-repeat: repeat;
+    background-size: auto;
+    color: #ffffff;
+}
+
+@media print {
+    body {
+        visibility: hidden;
+    }
+
+    .container,
+    .container-fluid {
+        width: auto;
+        max-width: none;
+    }
+
+    a::after {
+        content: "";
+    }
+
+    * {
+        background: none !important;
+        color: black !important;
+        box-shadow: none !important;
+    }
+
+    h1,
+    h2,
+    h3,
+    p,
+    table,
+    img {
+        page-break-inside: avoid;
+    }
+
+    tr {
+        page-break-inside: avoid;
+    }
+
+    #print-target {
+        visibility: visible;
+        position: absolute;
+        left: 0;
+        top: 0;
+        width: 100%;
+    }
+
+    #print-target .main-area-character {
+        display: grid !important;
+        grid-template-columns: 1fr 1fr !important;
+        gap: 10mm !important;
+        max-width: 100% !important;
+    }
+
+    #print-target .main-area-character>* {
+        break-inside: avoid;
+    }
+}

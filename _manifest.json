@@ -1,0 +1,802 @@
+{
+  "saved": [
+    {
+      "url": "https://botc.games/static/global.css",
+      "file": "static/global.css"
+    },
+    {
+      "url": "https://botc.games/static/theme-cool-slate.css",
+      "file": "static/theme-cool-slate.css"
+    },
+    {
+      "url": "https://umami.botc.games/script.js",
+      "file": "_external/umami.botc.games/script.js"
+    },
+    {
+      "url": "https://botc.games/assets/i18n-tU3PRK-l.js",
+      "file": "assets/i18n-tU3PRK-l.js"
+    },
+    {
+      "url": "https://botc.games/assets/main-CvaPwN6H.js",
+      "file": "assets/main-CvaPwN6H.js"
+    },
+    {
+      "url": "https://botc.games/assets/utils-C0Ka2w6v.js",
+      "file": "assets/utils-C0Ka2w6v.js"
+    },
+    {
+      "url": "https://botc.games/assets/vendor-D5J9533k.js",
+      "file": "assets/vendor-D5J9533k.js"
+    },
+    {
+      "url": "https://botc.games/assets/markdown-C7d-XFbo.js",
+      "file": "assets/markdown-C7d-XFbo.js"
+    },
+    {
+      "url": "https://botc.games/assets/sentry-CMnGUt01.js",
+      "file": "assets/sentry-CMnGUt01.js"
+    },
+    {
+      "url": "https://botc.games/assets/bootstrap-HrX-Mp4w.js",
+      "file": "assets/bootstrap-HrX-Mp4w.js"
+    },
+    {
+      "url": "https://botc.games/assets/index-CHo1eB3g.js",
+      "file": "assets/index-CHo1eB3g.js"
+    },
+    {
+      "url": "https://botc.games/assets/index-BYdU1u77.css",
+      "file": "assets/index-BYdU1u77.css"
+    },
+    {
+      "url": "https://botc.games/assets/main-BL2pgk-b.css",
+      "file": "assets/main-BL2pgk-b.css"
+    },
+    {
+      "url": "https://botc.games/static/browser-check.js",
+      "file": "static/browser-check.js"
+    },
+    {
+      "url": "https://cdn.botc.games/images/background-dark.png",
+      "file": "_external/cdn.botc.games/images/background-dark.png"
+    },
+    {
+      "url": "https://botc.games/manifest.json",
+      "file": "manifest.json"
+    },
+    {
+      "url": "https://botc.games/version.json",
+      "file": "version.json"
+    },
+    {
+      "url": "https://botc.games/assets/workbox-window.prod.es5-DMhd87Bj.js",
+      "file": "assets/workbox-window.prod.es5-DMhd87Bj.js"
+    },
+    {
+      "url": "https://botc.games/api/videos",
+      "file": "api/videos"
+    },
+    {
+      "url": "https://botc.games/static/images/LogoWhite.webp",
+      "file": "static/images/LogoWhite.webp"
+    },
+    {
+      "url": "https://botc.games/assets/fa-solid-900-8GirhLYJ.woff2",
+      "file": "assets/fa-solid-900-8GirhLYJ.woff2"
+    },
+    {
+      "url": "https://botc.games/assets/fa-regular-400-BVHPE7da.woff2",
+      "file": "assets/fa-regular-400-BVHPE7da.woff2"
+    },
+    {
+      "url": "https://botc.games/assets/fa-brands-400-BfBXV7Mm.woff2",
+      "file": "assets/fa-brands-400-BfBXV7Mm.woff2"
+    },
+    {
+      "url": "https://botc.games/static/images/LogoWithBackgroundSmall.webp",
+      "file": "static/images/LogoWithBackgroundSmall.webp"
+    },
+    {
+      "url": "https://botc.games/static/favicon.webp",
+      "file": "static/favicon.webp"
+    },
+    {
+      "url": "https://botc.games/api/roles/night-order",
+      "file": "api/roles/night-order"
+    },
+    {
+      "url": "https://cdn.botc.games/images/Community%20Created%20sleeve%20style.png",
+      "file": "_external/cdn.botc.games/images/Community Created sleeve style.png"
+    },
+    {
+      "url": "https://cdn.botc.games/images/resources/editions/bmr/logo.webp",
+      "file": "_external/cdn.botc.games/images/resources/editions/bmr/logo.webp"
+    },
+    {
+      "url": "https://cdn.botc.games/images/resources/editions/tb/logo.webp",
+      "file": "_external/cdn.botc.games/images/resources/editions/tb/logo.webp"
+    },
+    {
+      "url": "https://cdn.botc.games/images/resources/editions/snv/logo.webp",
+      "file": "_external/cdn.botc.games/images/resources/editions/snv/logo.webp"
+    },
+    {
+      "url": "https://cdn.botc.games/images/left-leaf.webp",
+      "file": "_external/cdn.botc.games/images/left-leaf.webp"
+    },
+    {
+      "url": "https://cdn.botc.games/images/resources/editions/custom/logo.webp",
+      "file": "_external/cdn.botc.games/images/resources/editions/custom/logo.webp"
+    },
+    {
+      "url": "https://cdn.botc.games/images/top-1.webp",
+      "file": "_external/cdn.botc.games/images/top-1.webp"
+    },
+    {
+      "url": "https://cdn.botc.games/images/resources/characters/carousel/steward_g.webp",
+      "file": "_external/cdn.botc.games/images/resources/characters/carousel/steward_g.webp"
+    },
+    {
+      "url": "https://cdn.botc.games/images/top-2.webp",
+      "file": "_external/cdn.botc.games/images/top-2.webp"
+    },
+    {
+      "url": "https://cdn.botc.games/images/resources/characters/carousel/knight_g.webp",
+      "file": "_external/cdn.botc.games/images/resources/characters/carousel/knight_g.webp"
+    },
+    {
+      "url": "https://cdn.botc.games/images/top-3.webp",
+      "file": "_external/cdn.botc.games/images/top-3.webp"
+    },
+    {
+      "url": "https://cdn.botc.games/images/resources/characters/carousel/noble_g.webp",
+      "file": "_external/cdn.botc.games/images/resources/characters/carousel/noble_g.webp"
+    },
+    {
+      "url": "https://cdn.botc.games/images/resources/characters/carousel/shugenja_g.webp",
+      "file": "_external/cdn.botc.games/images/resources/characters/carousel/shugenja_g.webp"
+    },
+    {
+      "url": "https://cdn.botc.games/images/resources/characters/carousel/pixie_g.webp",
+      "file": "_external/cdn.botc.games/images/resources/characters/carousel/pixie_g.webp"
+    },
+    {
+      "url": "https://cdn.botc.games/images/right-leaf.webp",
+      "file": "_external/cdn.botc.games/images/right-leaf.webp"
+    },
+    {
+      "url": "https://botc.games/static/images/setup.webp",
+      "file": "static/images/setup.webp"
+    },
+    {
+      "url": "https://cdn.botc.games/images/resources/characters/carousel/bountyhunter_g.webp",
+      "file": "_external/cdn.botc.games/images/resources/characters/carousel/bountyhunter_g.webp"
+    },
+    {
+      "url": "https://cdn.botc.games/images/resources/characters/carousel/kazali_e.webp",
+      "file": "_external/cdn.botc.games/images/resources/characters/carousel/kazali_e.webp"
+    },
+    {
+      "url": "https://cdn.botc.games/images/resources/characters/carousel/highpriestess_g.webp",
+      "file": "_external/cdn.botc.games/images/resources/characters/carousel/highpriestess_g.webp"
+    },
+    {
+      "url": "https://cdn.botc.games/images/resources/characters/carousel/marionette_e.webp",
+      "file": "_external/cdn.botc.games/images/resources/characters/carousel/marionette_e.webp"
+    },
+    {
+      "url": "https://cdn.botc.games/images/resources/characters/carousel/balloonist_g.webp",
+      "file": "_external/cdn.botc.games/images/resources/characters/carousel/balloonist_g.webp"
+    },
+    {
+      "url": "https://cdn.botc.games/images/resources/characters/carousel/general_g.webp",
+      "file": "_external/cdn.botc.games/images/resources/characters/carousel/general_g.webp"
+    },
+    {
+      "url": "https://cdn.botc.games/images/resources/characters/carousel/summoner_e.webp",
+      "file": "_external/cdn.botc.games/images/resources/characters/carousel/summoner_e.webp"
+    },
+    {
+      "url": "https://cdn.botc.games/images/resources/characters/carousel/preacher_g.webp",
+      "file": "_external/cdn.botc.games/images/resources/characters/carousel/preacher_g.webp"
+    },
+    {
+      "url": "https://cdn.botc.games/images/resources/characters/carousel/villageidiot_g.webp",
+      "file": "_external/cdn.botc.games/images/resources/characters/carousel/villageidiot_g.webp"
+    },
+    {
+      "url": "https://cdn.botc.games/images/resources/characters/carousel/boffin_e.webp",
+      "file": "_external/cdn.botc.games/images/resources/characters/carousel/boffin_e.webp"
+    },
+    {
+      "url": "https://cdn.botc.games/images/resources/characters/carousel/king_g.webp",
+      "file": "_external/cdn.botc.games/images/resources/characters/carousel/king_g.webp"
+    },
+    {
+      "url": "https://cdn.botc.games/images/resources/characters/carousel/riot_e.webp",
+      "file": "_external/cdn.botc.games/images/resources/characters/carousel/riot_e.webp"
+    },
+    {
+      "url": "https://cdn.botc.games/images/resources/characters/carousel/leviathan_e.webp",
+      "file": "_external/cdn.botc.games/images/resources/characters/carousel/leviathan_e.webp"
+    },
+    {
+      "url": "https://cdn.botc.games/images/resources/characters/carousel/cultleader_g.webp",
+      "file": "_external/cdn.botc.games/images/resources/characters/carousel/cultleader_g.webp"
+    },
+    {
+      "url": "https://cdn.botc.games/images/resources/characters/carousel/acrobat_g.webp",
+      "file": "_external/cdn.botc.games/images/resources/characters/carousel/acrobat_g.webp"
+    },
+    {
+      "url": "https://cdn.botc.games/images/resources/characters/carousel/lycanthrope_g.webp",
+      "file": "_external/cdn.botc.games/images/resources/characters/carousel/lycanthrope_g.webp"
+    },
+    {
+      "url": "https://cdn.botc.games/images/resources/characters/carousel/alsaahir_g.webp",
+      "file": "_external/cdn.botc.games/images/resources/characters/carousel/alsaahir_g.webp"
+    },
+    {
+      "url": "https://cdn.botc.games/images/resources/characters/carousel/vizier_e.webp",
+      "file": "_external/cdn.botc.games/images/resources/characters/carousel/vizier_e.webp"
+    },
+    {
+      "url": "https://cdn.botc.games/images/resources/characters/carousel/engineer_g.webp",
+      "file": "_external/cdn.botc.games/images/resources/characters/carousel/engineer_g.webp"
+    },
+    {
+      "url": "https://cdn.botc.games/images/resources/characters/carousel/legion_e.webp",
+      "file": "_external/cdn.botc.games/images/resources/characters/carousel/legion_e.webp"
+    },
+    {
+      "url": "https://cdn.botc.games/images/resources/characters/carousel/nightwatchman_g.webp",
+      "file": "_external/cdn.botc.games/images/resources/characters/carousel/nightwatchman_g.webp"
+    },
+    {
+      "url": "https://cdn.botc.games/images/resources/characters/carousel/huntsman_g.webp",
+      "file": "_external/cdn.botc.games/images/resources/characters/carousel/huntsman_g.webp"
+    },
+    {
+      "url": "https://cdn.botc.games/images/resources/characters/carousel/fisherman_g.webp",
+      "file": "_external/cdn.botc.games/images/resources/characters/carousel/fisherman_g.webp"
+    },
+    {
+      "url": "https://cdn.botc.games/images/resources/characters/carousel/princess_g.webp",
+      "file": "_external/cdn.botc.games/images/resources/characters/carousel/princess_g.webp"
+    },
+    {
+      "url": "https://cdn.botc.games/images/resources/characters/carousel/cannibal_g.webp",
+      "file": "_external/cdn.botc.games/images/resources/characters/carousel/cannibal_g.webp"
+    },
+    {
+      "url": "https://cdn.botc.games/images/resources/characters/carousel/alhadikhia_e.webp",
+      "file": "_external/cdn.botc.games/images/resources/characters/carousel/alhadikhia_e.webp"
+    },
+    {
+      "url": "https://cdn.botc.games/images/resources/characters/carousel/alchemist_g.webp",
+      "file": "_external/cdn.botc.games/images/resources/characters/carousel/alchemist_g.webp"
+    },
+    {
+      "url": "https://cdn.botc.games/images/resources/characters/carousel/zealot_g.webp",
+      "file": "_external/cdn.botc.games/images/resources/characters/carousel/zealot_g.webp"
+    },
+    {
+      "url": "https://cdn.botc.games/images/resources/characters/carousel/amnesiac_g.webp",
+      "file": "_external/cdn.botc.games/images/resources/characters/carousel/amnesiac_g.webp"
+    },
+    {
+      "url": "https://cdn.botc.games/images/resources/characters/carousel/farmer_g.webp",
+      "file": "_external/cdn.botc.games/images/resources/characters/carousel/farmer_g.webp"
+    },
+    {
+      "url": "https://cdn.botc.games/images/resources/characters/carousel/banshee_g.webp",
+      "file": "_external/cdn.botc.games/images/resources/characters/carousel/banshee_g.webp"
+    },
+    {
+      "url": "https://cdn.botc.games/images/resources/characters/carousel/choirboy_g.webp",
+      "file": "_external/cdn.botc.games/images/resources/characters/carousel/choirboy_g.webp"
+    },
+    {
+      "url": "https://cdn.botc.games/images/resources/characters/carousel/magician_g.webp",
+      "file": "_external/cdn.botc.games/images/resources/characters/carousel/magician_g.webp"
+    },
+    {
+      "url": "https://cdn.botc.games/images/resources/characters/carousel/poppygrower_g.webp",
+      "file": "_external/cdn.botc.games/images/resources/characters/carousel/poppygrower_g.webp"
+    },
+    {
+      "url": "https://cdn.botc.games/images/resources/characters/carousel/widow_e.webp",
+      "file": "_external/cdn.botc.games/images/resources/characters/carousel/widow_e.webp"
+    },
+    {
+      "url": "https://cdn.botc.games/images/resources/characters/carousel/atheist_g.webp",
+      "file": "_external/cdn.botc.games/images/resources/characters/carousel/atheist_g.webp"
+    },
+    {
+      "url": "https://cdn.botc.games/images/resources/characters/carousel/hermit_g.webp",
+      "file": "_external/cdn.botc.games/images/resources/characters/carousel/hermit_g.webp"
+    },
+    {
+      "url": "https://cdn.botc.games/images/resources/characters/carousel/ogre_g.webp",
+      "file": "_external/cdn.botc.games/images/resources/characters/carousel/ogre_g.webp"
+    },
+    {
+      "url": "https://cdn.botc.games/images/resources/characters/carousel/golem_g.webp",
+      "file": "_external/cdn.botc.games/images/resources/characters/carousel/golem_g.webp"
+    },
+    {
+      "url": "https://cdn.botc.games/images/resources/characters/carousel/plaguedoctor_g.webp",
+      "file": "_external/cdn.botc.games/images/resources/characters/carousel/plaguedoctor_g.webp"
+    },
+    {
+      "url": "https://cdn.botc.games/images/resources/characters/carousel/boomdandy_e.webp",
+      "file": "_external/cdn.botc.games/images/resources/characters/carousel/boomdandy_e.webp"
+    },
+    {
+      "url": "https://cdn.botc.games/images/resources/characters/carousel/hatter_g.webp",
+      "file": "_external/cdn.botc.games/images/resources/characters/carousel/hatter_g.webp"
+    },
+    {
+      "url": "https://cdn.botc.games/images/resources/characters/carousel/politician_g.webp",
+      "file": "_external/cdn.botc.games/images/resources/characters/carousel/politician_g.webp"
+    },
+    {
+      "url": "https://cdn.botc.games/images/resources/characters/carousel/damsel_g.webp",
+      "file": "_external/cdn.botc.games/images/resources/characters/carousel/damsel_g.webp"
+    },
+    {
+      "url": "https://cdn.botc.games/images/resources/characters/carousel/snitch_g.webp",
+      "file": "_external/cdn.botc.games/images/resources/characters/carousel/snitch_g.webp"
+    },
+    {
+      "url": "https://cdn.botc.games/images/resources/characters/carousel/heretic_g.webp",
+      "file": "_external/cdn.botc.games/images/resources/characters/carousel/heretic_g.webp"
+    },
+    {
+      "url": "https://cdn.botc.games/images/resources/characters/carousel/lleech_e.webp",
+      "file": "_external/cdn.botc.games/images/resources/characters/carousel/lleech_e.webp"
+    },
+    {
+      "url": "https://cdn.botc.games/images/resources/characters/carousel/puzzlemaster_g.webp",
+      "file": "_external/cdn.botc.games/images/resources/characters/carousel/puzzlemaster_g.webp"
+    },
+    {
+      "url": "https://cdn.botc.games/images/resources/characters/carousel/mezepheles_e.webp",
+      "file": "_external/cdn.botc.games/images/resources/characters/carousel/mezepheles_e.webp"
+    },
+    {
+      "url": "https://cdn.botc.games/images/resources/characters/carousel/harpy_e.webp",
+      "file": "_external/cdn.botc.games/images/resources/characters/carousel/harpy_e.webp"
+    },
+    {
+      "url": "https://cdn.botc.games/images/resources/characters/carousel/fearmonger_e.webp",
+      "file": "_external/cdn.botc.games/images/resources/characters/carousel/fearmonger_e.webp"
+    },
+    {
+      "url": "https://cdn.botc.games/images/resources/characters/carousel/lilmonsta_e.webp",
+      "file": "_external/cdn.botc.games/images/resources/characters/carousel/lilmonsta_e.webp"
+    },
+    {
+      "url": "https://cdn.botc.games/images/resources/characters/carousel/psychopath_e.webp",
+      "file": "_external/cdn.botc.games/images/resources/characters/carousel/psychopath_e.webp"
+    },
+    {
+      "url": "https://cdn.botc.games/images/resources/characters/carousel/wizard_e.webp",
+      "file": "_external/cdn.botc.games/images/resources/characters/carousel/wizard_e.webp"
+    },
+    {
+      "url": "https://cdn.botc.games/images/top-4.webp",
+      "file": "_external/cdn.botc.games/images/top-4.webp"
+    },
+    {
+      "url": "https://cdn.botc.games/images/resources/characters/carousel/xaan_e.webp",
+      "file": "_external/cdn.botc.games/images/resources/characters/carousel/xaan_e.webp"
+    },
+    {
+      "url": "https://cdn.botc.games/images/resources/characters/carousel/wraith_e.webp",
+      "file": "_external/cdn.botc.games/images/resources/characters/carousel/wraith_e.webp"
+    },
+    {
+      "url": "https://cdn.botc.games/images/resources/characters/carousel/goblin_e.webp",
+      "file": "_external/cdn.botc.games/images/resources/characters/carousel/goblin_e.webp"
+    },
+    {
+      "url": "https://cdn.botc.games/images/resources/characters/carousel/organgrinder_e.webp",
+      "file": "_external/cdn.botc.games/images/resources/characters/carousel/organgrinder_e.webp"
+    },
+    {
+      "url": "https://cdn.botc.games/images/resources/characters/carousel/yaggababble_e.webp",
+      "file": "_external/cdn.botc.games/images/resources/characters/carousel/yaggababble_e.webp"
+    },
+    {
+      "url": "https://cdn.botc.games/images/resources/characters/carousel/ojo_e.webp",
+      "file": "_external/cdn.botc.games/images/resources/characters/carousel/ojo_e.webp"
+    },
+    {
+      "url": "https://cdn.botc.games/images/resources/characters/carousel/lordoftyphon_e.webp",
+      "file": "_external/cdn.botc.games/images/resources/characters/carousel/lordoftyphon_e.webp"
+    },
+    {
+      "url": "https://cdn.botc.games/images/top-5.webp",
+      "file": "_external/cdn.botc.games/images/top-5.webp"
+    },
+    {
+      "url": "https://cdn.botc.games/images/token.webp",
+      "file": "_external/cdn.botc.games/images/token.webp"
+    },
+    {
+      "url": "https://botc.games/static/fonts/SortsMillGoudy.1.ttf",
+      "file": "static/fonts/SortsMillGoudy.1.ttf"
+    },
+    {
+      "url": "https://botc.games/api/scripts/Trouble%20Brewing/versions/latest",
+      "file": "api/scripts/Trouble Brewing/versions/latest"
+    },
+    {
+      "url": "https://botc.games/api/roles/type/traveller",
+      "file": "api/roles/type/traveller"
+    },
+    {
+      "url": "https://botc.games/api/roles/type/fabled",
+      "file": "api/roles/type/fabled"
+    },
+    {
+      "url": "https://botc.games/api/roles/type/loric",
+      "file": "api/roles/type/loric"
+    },
+    {
+      "url": "https://botc.games/api/scripts/by-script-id/133/versions/",
+      "file": "api/scripts/by-script-id/133/versions/index.html"
+    },
+    {
+      "url": "https://cdn.botc.games/images/resources/characters/tb/mayor_g.webp",
+      "file": "_external/cdn.botc.games/images/resources/characters/tb/mayor_g.webp"
+    },
+    {
+      "url": "https://cdn.botc.games/images/resources/characters/tb/soldier_g.webp",
+      "file": "_external/cdn.botc.games/images/resources/characters/tb/soldier_g.webp"
+    },
+    {
+      "url": "https://cdn.botc.games/images/resources/characters/tb/slayer_g.webp",
+      "file": "_external/cdn.botc.games/images/resources/characters/tb/slayer_g.webp"
+    },
+    {
+      "url": "https://cdn.botc.games/images/resources/characters/tb/virgin_g.webp",
+      "file": "_external/cdn.botc.games/images/resources/characters/tb/virgin_g.webp"
+    },
+    {
+      "url": "https://cdn.botc.games/images/resources/characters/tb/ravenkeeper_g.webp",
+      "file": "_external/cdn.botc.games/images/resources/characters/tb/ravenkeeper_g.webp"
+    },
+    {
+      "url": "https://cdn.botc.games/images/resources/characters/tb/monk_g.webp",
+      "file": "_external/cdn.botc.games/images/resources/characters/tb/monk_g.webp"
+    },
+    {
+      "url": "https://cdn.botc.games/images/resources/characters/tb/fortuneteller_g.webp",
+      "file": "_external/cdn.botc.games/images/resources/characters/tb/fortuneteller_g.webp"
+    },
+    {
+      "url": "https://cdn.botc.games/images/resources/characters/tb/empath_g.webp",
+      "file": "_external/cdn.botc.games/images/resources/characters/tb/empath_g.webp"
+    },
+    {
+      "url": "https://cdn.botc.games/images/resources/characters/tb/undertaker_g.webp",
+      "file": "_external/cdn.botc.games/images/resources/characters/tb/undertaker_g.webp"
+    },
+    {
+      "url": "https://cdn.botc.games/images/resources/characters/tb/chef_g.webp",
+      "file": "_external/cdn.botc.games/images/resources/characters/tb/chef_g.webp"
+    },
+    {
+      "url": "https://cdn.botc.games/images/resources/characters/tb/investigator_g.webp",
+      "file": "_external/cdn.botc.games/images/resources/characters/tb/investigator_g.webp"
+    },
+    {
+      "url": "https://cdn.botc.games/images/resources/characters/tb/librarian_g.webp",
+      "file": "_external/cdn.botc.games/images/resources/characters/tb/librarian_g.webp"
+    },
+    {
+      "url": "https://cdn.botc.games/images/resources/characters/tb/washerwoman_g.webp",
+      "file": "_external/cdn.botc.games/images/resources/characters/tb/washerwoman_g.webp"
+    },
+    {
+      "url": "https://cdn.botc.games/images/resources/characters/tb/recluse_g.webp",
+      "file": "_external/cdn.botc.games/images/resources/characters/tb/recluse_g.webp"
+    },
+    {
+      "url": "https://cdn.botc.games/images/resources/characters/tb/saint_g.webp",
+      "file": "_external/cdn.botc.games/images/resources/characters/tb/saint_g.webp"
+    },
+    {
+      "url": "https://cdn.botc.games/images/resources/characters/tb/drunk_g.webp",
+      "file": "_external/cdn.botc.games/images/resources/characters/tb/drunk_g.webp"
+    },
+    {
+      "url": "https://cdn.botc.games/images/resources/characters/tb/butler_g.webp",
+      "file": "_external/cdn.botc.games/images/resources/characters/tb/butler_g.webp"
+    },
+    {
+      "url": "https://cdn.botc.games/images/resources/characters/tb/baron_e.webp",
+      "file": "_external/cdn.botc.games/images/resources/characters/tb/baron_e.webp"
+    },
+    {
+      "url": "https://cdn.botc.games/images/resources/characters/tb/scarletwoman_e.webp",
+      "file": "_external/cdn.botc.games/images/resources/characters/tb/scarletwoman_e.webp"
+    },
+    {
+      "url": "https://cdn.botc.games/images/resources/characters/tb/spy_e.webp",
+      "file": "_external/cdn.botc.games/images/resources/characters/tb/spy_e.webp"
+    },
+    {
+      "url": "https://cdn.botc.games/images/resources/characters/tb/imp_e.webp",
+      "file": "_external/cdn.botc.games/images/resources/characters/tb/imp_e.webp"
+    },
+    {
+      "url": "https://cdn.botc.games/images/resources/characters/tb/poisoner_e.webp",
+      "file": "_external/cdn.botc.games/images/resources/characters/tb/poisoner_e.webp"
+    },
+    {
+      "url": "https://botc.games/api/scripts/Bad%20Moon%20Rising/versions/latest",
+      "file": "api/scripts/Bad Moon Rising/versions/latest"
+    },
+    {
+      "url": "https://botc.games/api/scripts/by-script-id/135/versions/",
+      "file": "api/scripts/by-script-id/135/versions/index.html"
+    },
+    {
+      "url": "https://cdn.botc.games/images/resources/characters/bmr/fool_g.webp",
+      "file": "_external/cdn.botc.games/images/resources/characters/bmr/fool_g.webp"
+    },
+    {
+      "url": "https://cdn.botc.games/images/resources/characters/bmr/pacifist_g.webp",
+      "file": "_external/cdn.botc.games/images/resources/characters/bmr/pacifist_g.webp"
+    },
+    {
+      "url": "https://cdn.botc.games/images/resources/characters/bmr/tealady_g.webp",
+      "file": "_external/cdn.botc.games/images/resources/characters/bmr/tealady_g.webp"
+    },
+    {
+      "url": "https://cdn.botc.games/images/resources/characters/bmr/minstrel_g.webp",
+      "file": "_external/cdn.botc.games/images/resources/characters/bmr/minstrel_g.webp"
+    },
+    {
+      "url": "https://cdn.botc.games/images/resources/characters/bmr/professor_g.webp",
+      "file": "_external/cdn.botc.games/images/resources/characters/bmr/professor_g.webp"
+    },
+    {
+      "url": "https://cdn.botc.games/images/resources/characters/bmr/courtier_g.webp",
+      "file": "_external/cdn.botc.games/images/resources/characters/bmr/courtier_g.webp"
+    },
+    {
+      "url": "https://cdn.botc.games/images/resources/characters/bmr/gossip_g.webp",
+      "file": "_external/cdn.botc.games/images/resources/characters/bmr/gossip_g.webp"
+    },
+    {
+      "url": "https://cdn.botc.games/images/resources/characters/bmr/gambler_g.webp",
+      "file": "_external/cdn.botc.games/images/resources/characters/bmr/gambler_g.webp"
+    },
+    {
+      "url": "https://cdn.botc.games/images/resources/characters/bmr/innkeeper_g.webp",
+      "file": "_external/cdn.botc.games/images/resources/characters/bmr/innkeeper_g.webp"
+    },
+    {
+      "url": "https://cdn.botc.games/images/resources/characters/bmr/exorcist_g.webp",
+      "file": "_external/cdn.botc.games/images/resources/characters/bmr/exorcist_g.webp"
+    },
+    {
+      "url": "https://cdn.botc.games/images/resources/characters/bmr/chambermaid_g.webp",
+      "file": "_external/cdn.botc.games/images/resources/characters/bmr/chambermaid_g.webp"
+    },
+    {
+      "url": "https://cdn.botc.games/images/resources/characters/bmr/sailor_g.webp",
+      "file": "_external/cdn.botc.games/images/resources/characters/bmr/sailor_g.webp"
+    },
+    {
+      "url": "https://cdn.botc.games/images/resources/characters/bmr/grandmother_g.webp",
+      "file": "_external/cdn.botc.games/images/resources/characters/bmr/grandmother_g.webp"
+    },
+    {
+      "url": "https://cdn.botc.games/images/resources/characters/bmr/lunatic_g.webp",
+      "file": "_external/cdn.botc.games/images/resources/characters/bmr/lunatic_g.webp"
+    },
+    {
+      "url": "https://cdn.botc.games/images/resources/characters/bmr/goon_g.webp",
+      "file": "_external/cdn.botc.games/images/resources/characters/bmr/goon_g.webp"
+    },
+    {
+      "url": "https://cdn.botc.games/images/resources/characters/bmr/moonchild_g.webp",
+      "file": "_external/cdn.botc.games/images/resources/characters/bmr/moonchild_g.webp"
+    },
+    {
+      "url": "https://cdn.botc.games/images/resources/characters/bmr/tinker_g.webp",
+      "file": "_external/cdn.botc.games/images/resources/characters/bmr/tinker_g.webp"
+    },
+    {
+      "url": "https://cdn.botc.games/images/resources/characters/bmr/mastermind_e.webp",
+      "file": "_external/cdn.botc.games/images/resources/characters/bmr/mastermind_e.webp"
+    },
+    {
+      "url": "https://cdn.botc.games/images/resources/characters/bmr/devilsadvocate_e.webp",
+      "file": "_external/cdn.botc.games/images/resources/characters/bmr/devilsadvocate_e.webp"
+    },
+    {
+      "url": "https://cdn.botc.games/images/resources/characters/bmr/assassin_e.webp",
+      "file": "_external/cdn.botc.games/images/resources/characters/bmr/assassin_e.webp"
+    },
+    {
+      "url": "https://cdn.botc.games/images/resources/characters/bmr/po_e.webp",
+      "file": "_external/cdn.botc.games/images/resources/characters/bmr/po_e.webp"
+    },
+    {
+      "url": "https://cdn.botc.games/images/resources/characters/bmr/godfather_e.webp",
+      "file": "_external/cdn.botc.games/images/resources/characters/bmr/godfather_e.webp"
+    },
+    {
+      "url": "https://cdn.botc.games/images/resources/characters/bmr/shabaloth_e.webp",
+      "file": "_external/cdn.botc.games/images/resources/characters/bmr/shabaloth_e.webp"
+    },
+    {
+      "url": "https://cdn.botc.games/images/resources/characters/bmr/pukka_e.webp",
+      "file": "_external/cdn.botc.games/images/resources/characters/bmr/pukka_e.webp"
+    },
+    {
+      "url": "https://cdn.botc.games/images/resources/characters/bmr/zombuul_e.webp",
+      "file": "_external/cdn.botc.games/images/resources/characters/bmr/zombuul_e.webp"
+    },
+    {
+      "url": "https://botc.games/api/scripts/Sects%20and%20Violets/versions/latest",
+      "file": "api/scripts/Sects and Violets/versions/latest"
+    },
+    {
+      "url": "https://botc.games/api/scripts/by-script-id/134/versions/",
+      "file": "api/scripts/by-script-id/134/versions/index.html"
+    },
+    {
+      "url": "https://cdn.botc.games/images/resources/characters/snv/sage_g.webp",
+      "file": "_external/cdn.botc.games/images/resources/characters/snv/sage_g.webp"
+    },
+    {
+      "url": "https://cdn.botc.games/images/resources/characters/snv/juggler_g.webp",
+      "file": "_external/cdn.botc.games/images/resources/characters/snv/juggler_g.webp"
+    },
+    {
+      "url": "https://cdn.botc.games/images/resources/characters/snv/artist_g.webp",
+      "file": "_external/cdn.botc.games/images/resources/characters/snv/artist_g.webp"
+    },
+    {
+      "url": "https://cdn.botc.games/images/resources/characters/snv/philosopher_g.webp",
+      "file": "_external/cdn.botc.games/images/resources/characters/snv/philosopher_g.webp"
+    },
+    {
+      "url": "https://cdn.botc.games/images/resources/characters/snv/seamstress_g.webp",
+      "file": "_external/cdn.botc.games/images/resources/characters/snv/seamstress_g.webp"
+    },
+    {
+      "url": "https://cdn.botc.games/images/resources/characters/snv/savant_g.webp",
+      "file": "_external/cdn.botc.games/images/resources/characters/snv/savant_g.webp"
+    },
+    {
+      "url": "https://cdn.botc.games/images/resources/characters/snv/oracle_g.webp",
+      "file": "_external/cdn.botc.games/images/resources/characters/snv/oracle_g.webp"
+    },
+    {
+      "url": "https://cdn.botc.games/images/resources/characters/snv/flowergirl_g.webp",
+      "file": "_external/cdn.botc.games/images/resources/characters/snv/flowergirl_g.webp"
+    },
+    {
+      "url": "https://cdn.botc.games/images/resources/characters/snv/towncrier_g.webp",
+      "file": "_external/cdn.botc.games/images/resources/characters/snv/towncrier_g.webp"
+    },
+    {
+      "url": "https://cdn.botc.games/images/resources/characters/snv/mathematician_g.webp",
+      "file": "_external/cdn.botc.games/images/resources/characters/snv/mathematician_g.webp"
+    },
+    {
+      "url": "https://cdn.botc.games/images/resources/characters/snv/snakecharmer_g.webp",
+      "file": "_external/cdn.botc.games/images/resources/characters/snv/snakecharmer_g.webp"
+    },
+    {
+      "url": "https://cdn.botc.games/images/resources/characters/snv/dreamer_g.webp",
+      "file": "_external/cdn.botc.games/images/resources/characters/snv/dreamer_g.webp"
+    },
+    {
+      "url": "https://cdn.botc.games/images/resources/characters/snv/clockmaker_g.webp",
+      "file": "_external/cdn.botc.games/images/resources/characters/snv/clockmaker_g.webp"
+    },
+    {
+      "url": "https://cdn.botc.games/images/resources/characters/snv/klutz_g.webp",
+      "file": "_external/cdn.botc.games/images/resources/characters/snv/klutz_g.webp"
+    },
+    {
+      "url": "https://cdn.botc.games/images/resources/characters/snv/barber_g.webp",
+      "file": "_external/cdn.botc.games/images/resources/characters/snv/barber_g.webp"
+    },
+    {
+      "url": "https://cdn.botc.games/images/resources/characters/snv/sweetheart_g.webp",
+      "file": "_external/cdn.botc.games/images/resources/characters/snv/sweetheart_g.webp"
+    },
+    {
+      "url": "https://cdn.botc.games/images/resources/characters/snv/mutant_g.webp",
+      "file": "_external/cdn.botc.games/images/resources/characters/snv/mutant_g.webp"
+    },
+    {
+      "url": "https://cdn.botc.games/images/resources/characters/snv/pithag_e.webp",
+      "file": "_external/cdn.botc.games/images/resources/characters/snv/pithag_e.webp"
+    },
+    {
+      "url": "https://cdn.botc.games/images/resources/characters/snv/cerenovus_e.webp",
+      "file": "_external/cdn.botc.games/images/resources/characters/snv/cerenovus_e.webp"
+    },
+    {
+      "url": "https://cdn.botc.games/images/resources/characters/snv/eviltwin_e.webp",
+      "file": "_external/cdn.botc.games/images/resources/characters/snv/eviltwin_e.webp"
+    },
+    {
+      "url": "https://cdn.botc.games/images/resources/characters/snv/witch_e.webp",
+      "file": "_external/cdn.botc.games/images/resources/characters/snv/witch_e.webp"
+    },
+    {
+      "url": "https://cdn.botc.games/images/resources/characters/snv/vortox_e.webp",
+      "file": "_external/cdn.botc.games/images/resources/characters/snv/vortox_e.webp"
+    },
+    {
+      "url": "https://cdn.botc.games/images/resources/characters/snv/nodashii_e.webp",
+      "file": "_external/cdn.botc.games/images/resources/characters/snv/nodashii_e.webp"
+    },
+    {
+      "url": "https://cdn.botc.games/images/resources/characters/snv/vigormortis_e.webp",
+      "file": "_external/cdn.botc.games/images/resources/characters/snv/vigormortis_e.webp"
+    },
+    {
+      "url": "https://cdn.botc.games/images/resources/characters/snv/fanggu_e.webp",
+      "file": "_external/cdn.botc.games/images/resources/characters/snv/fanggu_e.webp"
+    },
+    {
+      "url": "https://botc.games/api/scripts/search/everything?type=full&homebrew=true",
+      "file": "api/scripts/search/everything"
+    },
+    {
+      "url": "https://botc.games/api/scripts/search/everythi?type=full&homebrew=true",
+      "file": "api/scripts/search/everythi"
+    },
+    {
+      "url": "https://botc.games/api/scripts/by-pk/b45b25a5-caab-4c3f-977c-7f19eacb98f0",
+      "file": "api/scripts/by-pk/b45b25a5-caab-4c3f-977c-7f19eacb98f0"
+    }
+  ],
+  "failed": [
+    {
+      "url": "https://o4509288692973568.ingest.de.sentry.io/api/4509288694480977/envelope/?sentry_version=7&sentry_key=d6c172f66b092562053ac10c95ffdaa1&sentry_client=sentry.javascript.svelte%2F9.46.0",
+      "reason": "Failed to fetch (o4509288692973568.ingest.de.sentry.io)"
+    },
+    {
+      "url": "https://botc.games/api/auth/discord/refresh",
+      "reason": "HTTP 405"
+    },
+    {
+      "url": "https://www.youtube-nocookie.com/embed/mUFg-WoDITE",
+      "reason": "Failed to fetch (www.youtube-nocookie.com)"
+    },
+    {
+      "url": "https://www.youtube-nocookie.com/embed/BEvkHCKYflE",
+      "reason": "Failed to fetch (www.youtube-nocookie.com)"
+    },
+    {
+      "url": "https://features.botc.games/api/frontend?sessionId=736128509&appName=digital-grimoire&environment=default",
+      "reason": "HTTP 401"
+    },
+    {
+      "url": "https://umami.botc.games/api/send",
+      "reason": "HTTP 405"
+    },
+    {
+      "url": "https://botc.games/api/roles/bulk",
+      "reason": "HTTP 404"
+    },
+    {
+      "url": "https://botc.games/api/scripts/match",
+      "reason": "HTTP 404"
+    }
+  ]
+}
