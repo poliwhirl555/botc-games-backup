@@ -62,30 +62,14 @@ def homebrew_role(e):
             "allowMultiple": False, "seesGrim": False, "publicInBag": False, "jinxes": [],
             "characteristics": [], "wikiPage": None, "homebrew": True}
 
-def order(v):
-    return [norm(x) for x in v] if isinstance(v, list) else None
-
-def parse_script(data):
-    """standard script JSON -> (meta, entries) or None"""
-    if isinstance(data, list):
-        meta = next((e for e in data if isinstance(e, dict) and e.get("id") == "_meta"), {})
-        entries = [e for e in data if not (isinstance(e, dict) and e.get("id") == "_meta")]
-    elif isinstance(data, dict) and isinstance(data.get("roles"), list):
-        meta, entries = data, data["roles"]
-    else:
-        return None
-    return (meta, entries) if entries else None
-
 class Script:
-    def __init__(self, path, meta, entries, pk=None, script_id=None, hidden=False):
-        self.meta, self.entries, self.hidden = meta, entries, hidden
+    def __init__(self, path, meta, entries):
+        self.meta, self.entries = meta, entries
         self.name = str(meta.get("name") or meta.get("script") or os.path.splitext(os.path.basename(path))[0])
         self.author = str(meta.get("author") or "Unknown")
         self.version = str(meta.get("version") or "1.0.0")
-        if pk is None:
-            pk = meta.get("pk") if meta.get("pk") is not None else str(uuid.uuid5(uuid.NAMESPACE_URL, os.path.relpath(path, ARGS.scripts)))
-        self.pk = pk
-        self.script_id = script_id if script_id is not None else meta.get("scriptId")
+        self.pk = meta.get("pk") if meta.get("pk") is not None else str(uuid.uuid5(uuid.NAMESPACE_URL, os.path.relpath(path, ARGS.scripts)))
+        self.script_id = meta.get("scriptId")
         self.homebrew = any(isinstance(e, dict) and (e.get("team") or e.get("ability")) and norm(e.get("id")) not in OFFICIAL for e in entries)
     def summary(self):
         return {"name": self.name, "author": self.author, "pk": self.pk, "scriptId": self.script_id, "version": self.version,
@@ -100,8 +84,7 @@ class Script:
                 roles.append(homebrew_role(e))
         return {"script": self.name, "pk": self.pk, "scriptId": self.script_id, "logo": self.meta.get("logo"),
                 "version": self.version, "author": self.author, "type": "full", "roles": roles,
-                "bootlegger": self.meta.get("bootlegger") or None,
-                "firstNight": order(self.meta.get("firstNight")), "otherNight": order(self.meta.get("otherNight"))}
+                "bootlegger": None, "firstNight": self.meta.get("firstNight"), "otherNight": self.meta.get("otherNight")}
 
 OFFICIAL, SCRIPTS = roles_by_id(), []
 if ARGS.scripts:
@@ -110,38 +93,22 @@ if ARGS.scripts:
             data = json.load(open(f, encoding="utf-8-sig"))
         except Exception:
             continue
-        parsed = parse_script(data)
-        if parsed:
-            SCRIPTS.append(Script(f, parsed[0], parsed[1]))
+        if isinstance(data, list):
+            meta = next((e for e in data if isinstance(e, dict) and e.get("id") == "_meta"), {})
+            entries = [e for e in data if not (isinstance(e, dict) and e.get("id") == "_meta")]
+        elif isinstance(data, dict) and isinstance(data.get("roles"), list):
+            meta, entries = data, data["roles"]
+        else:
+            continue
+        if entries:
+            SCRIPTS.append(Script(f, meta, entries))
     print(f"Indexed {len(SCRIPTS)} scripts from {ARGS.scripts}")
     if not OFFICIAL:
         print("WARNING: no role lists found under api/roles/type - official roles can't be resolved")
 
-CUSTOM_DIR = os.path.join(ROOT, "_custom_scripts")
-NEXT_ID = [900000]
-def add_custom(raw, pk=None, sid=None):
-    parsed = parse_script(raw)
-    if not parsed:
-        return None
-    if pk is None:
-        pk = sid = NEXT_ID[0]; NEXT_ID[0] += 1
-        os.makedirs(CUSTOM_DIR, exist_ok=True)
-        json.dump({"pk": pk, "scriptId": sid, "script": raw}, open(os.path.join(CUSTOM_DIR, f"{pk}.json"), "w", encoding="utf8"), ensure_ascii=False)
-    sc = Script(None, parsed[0], parsed[1], pk=pk, script_id=sid, hidden=True)
-    SCRIPTS.append(sc)
-    return sc
-
-for f in sorted(glob.glob(os.path.join(CUSTOM_DIR, "*.json"))):
-    try:
-        d = json.load(open(f, encoding="utf8"))
-        add_custom(d["script"], d["pk"], d["scriptId"])
-        NEXT_ID[0] = max(NEXT_ID[0], int(d["pk"]) + 1)
-    except Exception:
-        pass
-
 def search_scripts(q, homebrew=True):
     q = q.strip().lower()
-    hits = [s for s in SCRIPTS if not s.hidden and (q in s.name.lower() or q in s.author.lower()) and (homebrew or not s.homebrew)]
+    hits = [s for s in SCRIPTS if (q in s.name.lower() or q in s.author.lower()) and (homebrew or not s.homebrew)]
     hits.sort(key=lambda s: (not s.name.lower().startswith(q), s.name.lower()))
     return [s.summary() for s in hits[:24]]
 
@@ -177,7 +144,7 @@ class H(SimpleHTTPRequestHandler):
 
         if is_api:
             m = re.match(r"^/api/scripts/search/(.*)$", path)
-            if m and any(not x.hidden for x in SCRIPTS):
+            if m and SCRIPTS:
                 qs = urllib.parse.parse_qs(urllib.parse.urlsplit(self.path).query)
                 res = search_scripts(m.group(1), qs.get("homebrew", ["true"])[0].lower() != "false")
                 if res or not ARGS.proxy:
@@ -260,23 +227,6 @@ class H(SimpleHTTPRequestHandler):
             roles = roles_by_id()                    # app expects {roles: [one per requested id, in order], missing: [ids]}
             found = [roles.get(norm(i)) for i in ids]
             return self.json({"roles": found, "missing": [i for i, r in zip(ids, found) if r is None]})
-        if path.rstrip("/") == "/api/scripts/upload-custom":
-            try:
-                data = json.loads(body or b"null")
-            except Exception:
-                data = None
-            cands = [data] if isinstance(data, list) else (list(data.values()) if isinstance(data, dict) else [])
-            sc = None
-            for c in cands:
-                if isinstance(c, str):
-                    try: c = json.loads(c)
-                    except Exception: continue
-                sc = add_custom(c)
-                if sc: break
-            if not sc:
-                return self.reply(400, b'{"error":"could not read script"}', "application/json")
-            return self.json({"created": True, "pk": sc.pk, "scriptId": sc.script_id, "version": sc.version,
-                              "name": sc.name, "author": sc.author}, local=False)
         if path.startswith("/api/") and self.proxy("POST", body):
             return
         self.reply(404, b"{}", "application/json")   # analytics/auth/etc. fail quietly
